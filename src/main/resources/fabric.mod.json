@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "setwp",
+  "version": "1.0.0",
+  "name": "Set Waypoint",
+  "description": "/set <name> เพื่อบันทึก waypoint",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.setwp.SetWaypoint"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
